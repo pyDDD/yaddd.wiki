@@ -1,6 +1,6 @@
 Domain Driven thesaurus
 
-| Therm                | Meaning | Description |
+| Term                 | Meaning | Description |
 | -------------------- | ------- | ----------- |
 | Bounded Context      |         |             |
 | Domain               |         |             |
@@ -15,4 +15,4 @@ Domain Driven thesaurus
 | Domain Event         |         |             |
 | Domain Interface     |         |             |
 | Domain Service       |         |             |
-| Specification        | An object encapsulating business rule. | Provides interface for checks which can be combined with logical operators. |
+| Specification        | An object encapsulating business rule. | Provides an interface for checks which can be combined with logical operators. |

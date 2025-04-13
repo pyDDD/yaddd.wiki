@@ -15,4 +15,4 @@ Domain Driven thesaurus
 | Domain Event         |         |             |
 | Domain Interface     |         |             |
 | Domain Service       |         |             |
-| Specification        | An object encapsulating business rule. | Provides rules which can be combined with logical rules. |
+| Specification        | An object encapsulating business rule. | Provides interface for checks which can be combined with logical operators. |
